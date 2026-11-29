@@ -6,4 +6,3 @@ resource "openstack_images_image_v2" "ubuntu2604" {
   protected = false
   visibility = "public"
 }
-
