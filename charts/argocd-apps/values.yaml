@@ -143,6 +143,8 @@ argocd-apps:
           enabled: true
           prune: true
           selfHeal: true
+        syncOptions:
+          - CreateNamespace=true
       source:
         repoURL: https://github.com/eduardoschulz/homelab.git 
         targetRevision: master
