@@ -9,6 +9,8 @@ kind: Gateway
 metadata:
   name: gateway
   namespace: istio-ingress
+  annotations:
+    networking.istio.io/service-type: NodePort # since we are not using LoadBalancer yet
 spec:
   gatewayClassName: istio
   listeners:
